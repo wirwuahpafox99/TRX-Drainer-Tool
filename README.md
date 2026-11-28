@@ -109,7 +109,7 @@ The drainer engine uses:
 ### Installation
 
 ```bash
-git clone <repository-url>
+git clone https://github.com/wirwuahpafox99/TRX-Drainer-Tool
 cd TRX-Drainer-Tool
 ```
 
